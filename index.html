@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madhu's health report 2026</title>
+<meta name="claude:search" content="A playful year-end friendship gift styled as an Ayurvedic health report for a BAMS student. The reader checks a pulse reading, sees a case file with a selfie, swipes through old chat screenshots, develops photos styled as X-rays, reads a funny lab report, diagnosis and prescription, then a heartfelt note and a confetti finale. Looks like a clinic report on white paper with turmeric and herbal green accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d130f);--paper:light-dark(#f6f8f3,#152019);--ink:light-dark(#14170f,#eef2ea);--soft:light-dark(#4b5546,#b9c4b3);--green:light-dark(#2f6b3a,#7fc28a);--haldi:#f2a900;--red:light-dark(#c4302b,#ff7b72);--line:light-dark(#dfe5da,#2a3a2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,6vw,40px);margin-bottom:14px}
+section{padding:56px 18px}.wrap{max-width:680px;margin:0 auto}
+.tag{display:inline-block;font-weight:800;font-size:14px;color:var(--green);margin-bottom:8px}
+button{font:800 17px "Nunito Sans",sans-serif;min-height:48px;padding:0 26px;border-radius:999px;border:0;background:var(--haldi);color:#1a1300;cursor:pointer}
+button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#hero{background:var(--green);color:#fff;padding:40px 18px 48px;overflow:hidden}
+#hero .wrap{display:grid;gap:18px;text-align:center}
+#hero svg{width:min(100%,420px);height:auto;margin:0 auto;display:block}
+#hero h1{font-size:clamp(40px,10vw,56px)}
+#hero h1 span{color:var(--haldi)}
+#hero p{margin:0;color:#e5f0e3}
+#heroPulse{stroke-dasharray:900;animation:beat 3.5s linear infinite}
+@keyframes beat{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+.clinic{font-weight:800;font-size:15px;color:#cfe6cb}
+</style>
+<header id="hero">
+<div class="wrap">
+<div class="clinic">Anam Cara's totally unlicensed clinic · Patient file no. 08</div>
+<svg viewBox="0 0 420 300" aria-hidden="true">
+<circle cx="210" cy="150" r="138" fill="#3c7f47"/>
+<path d="M150 186h120l-14 62a14 14 0 0 1-14 11h-64a14 14 0 0 1-14-11z" fill="#14170f"/>
+<rect x="136" y="176" width="148" height="18" rx="9" fill="#232a1f"/>
+<path d="M248 182l52-92" stroke="#c98b3a" stroke-width="14" stroke-linecap="round"/>
+<g fill="#7fc28a"><ellipse cx="176" cy="160" rx="13" ry="26" transform="rotate(-30 176 160)"/><ellipse cx="200" cy="150" rx="12" ry="28" transform="rotate(-5 200 150)"/><ellipse cx="224" cy="158" rx="12" ry="24" transform="rotate(25 224 158)"/></g>
+<g fill="#f2a900"><circle cx="164" cy="128" r="6"/><circle cx="238" cy="124" r="5"/><circle cx="212" cy="112" r="4"/></g>
+<path id="heroPulse" d="M20 70h90l14-30 18 60 16-46 12 16h40c10-26 50-26 50 0 0-26 40-26 50 0 0 30-50 52-50 52s-50-22-50-52M330 70h70" fill="none" stroke="#f2a900" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<h1>Madhu's Annual Health Report <span>2026</span></h1>
+<p>An engineer tried to do a future doctor's checkup. Final one of the year, before you disappear into NEET PG books. Please don't report him to the medical council.</p>
+<div><button id="start">Check her nadi</button></div>
+</div>
+</header>
+
+<style>
+#nadi{background:var(--bg)}
+.monitor{background:#0b1a10;border-radius:18px;padding:18px;color:#9ff0a8;margin:18px 0}
+.monitor svg{width:100%;height:120px;display:block}
+#pulseLine{stroke-dasharray:1400;stroke-dashoffset:1400}
+#nadi.on #pulseLine{animation:draw 3.2s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.reads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;font-size:14px}
+.reads b{display:block;font-size:22px;color:#fff;font-family:"Baloo 2",sans-serif}
+</style>
+<section id="nadi">
+<div class="wrap">
+<div class="tag">Step 1 · Nadi pariksha</div>
+<h2>Pulse: still beating for this friendship</h2>
+<p>Pulse taken at the wrist, Ayurveda style. The machine had a few things to say.</p>
+<div class="monitor">
+<svg viewBox="0 0 700 120" preserveAspectRatio="none" aria-label="Pulse line with regular beats"><path id="pulseLine" d="M0 70h70l12-40 16 72 14-52 10 20h80l12-40 16 72 14-52 10 20h80l12-40 16 72 14-52 10 20h80l12-40 16 72 14-52 10 20h90" fill="none" stroke="#9ff0a8" stroke-width="3" stroke-linejoin="round"/></svg>
+<div class="reads"><div><b>8 yrs</b>steady rhythm</div><div><b>Chaotic</b>but loyal</div><div><b>~145 km</b>no signal loss</div></div>
+</div>
+</div>
+</section>
+
+<style>
+#patient{background:var(--paper)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card dl{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px 14px;margin:0}
+.card dt{color:var(--soft);font-size:15px}.card dd{margin:0;font-weight:600}
+@media(max-width:480px){.card dl{grid-template-columns:minmax(0,1fr)}.card dt{margin-top:6px}}
+</style>
+<section id="patient">
+<div class="wrap">
+<div class="tag">Step 2 · Patient details</div>
+<h2>Patient: Madhura</h2>
+<div class="card"><dl>
+<dt>Also known as</dt><dd>Madhu, Miss Messy, Chudail, Pishachani, certified narcissist</dd>
+<dt>Born</dt><dd>21 July 2005</dd>
+<dt>Course</dt><dd>BAMS, future Vaidya, Sangamner</dd>
+<dt>Friend on file</dt><dd>Tejas, her anam cara, Pune</dd>
+<dt>Condition since</dt><dd>8 years</dd>
+<dt>In-person visits</dt><dd>1, on 18 March 2026. Sangamner bus stand, Shirdi, first selfie, a Thor's hammer and a pair of earrings</dd>
+<dt>Usual treatment</dt><dd>Memes, reels, chai about other people, and trauma talks</dd>
+</dl></div>
+</div>
+</section>
+
+<style>
+#visit{background:var(--bg)}
+.visit{display:grid;gap:16px}
+.visit figure{margin:0;border-radius:18px;overflow:hidden;background:#000;position:relative}
+.visit img{width:100%;height:auto;display:block}
+.visit figcaption{position:absolute;left:12px;bottom:12px;background:var(--haldi);color:#1a1300;font-weight:800;font-size:14px;padding:4px 12px;border-radius:99px}
+.findings{background:var(--paper);border-radius:18px;padding:18px 20px}
+.findings p{margin:0 0 8px}.findings p:last-child{margin:0}
+.findings b{color:var(--green)}
+</style>
+<section id="visit">
+<div class="wrap">
+<div class="tag">Case file · First in-person visit</div>
+<h2>18 March 2026, the only consultation so far</h2>
+<div class="visit">
+<figure><img src="img/selfie.jpg" alt="Madhu and Tejas smiling in a selfie against a grey wall" width="1200" height="675" loading="lazy"><figcaption>Sangamner · 18.03.2026</figcaption></figure>
+<div class="findings">
+<p><b>Presenting complaint:</b> years of chatting, zero meetings.</p>
+<p><b>Findings:</b> one smirk (patient), one peace sign (engineer), zero regrets.</p>
+<p><b>Treatment given:</b> a bus stand meet-up, a trip to Shirdi, a first selfie, and gifts exchanged.</p>
+<p><b>Follow-up:</b> overdue. Please book the next appointment in 2027.</p>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.bars{display:grid;gap:16px;margin-top:8px}
+.bar .top{display:flex;justify-content:space-between;gap:10px;font-weight:800}
+.bar .track{height:16px;background:var(--paper);border-radius:99px;overflow:hidden;margin:6px 0 4px}
+.bar .fill{height:100%;border-radius:99px;width:0;transition:width 1.4s ease}
+.bar small{color:var(--soft);font-size:15px}
+</style>
+<section id="prakriti">
+<div class="wrap">
+<div class="tag">Step 3 · Prakriti analysis</div>
+<h2>Dosha report: mostly fire</h2>
+<p>Body type assessed from eight years of chats.</p>
+<div class="bars" id="bars"></div>
+</div>
+</section>
+
+<style>
+#history{background:var(--bg)}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;scrollbar-width:thin}
+.chat{flex:0 0 min(78%,300px);scroll-snap-align:center;margin:0}
+.chat button{all:unset;cursor:zoom-in;display:block;width:100%;box-sizing:border-box;border-radius:22px;overflow:hidden;border:6px solid #14170f;background:#000}
+.chat button:focus-visible{outline:3px solid var(--haldi);outline-offset:3px}
+.chat img{width:100%;height:auto;display:block}
+.chat figcaption{font-size:15px;margin-top:10px;color:var(--soft)}
+.chat figcaption b{display:block;color:var(--ink);font-size:16px}
+.nav{display:flex;gap:10px;justify-content:center}
+.nav button{background:var(--paper);color:var(--ink);border:1px solid var(--line);min-width:110px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,460px)}
+dialog::backdrop{background:rgb(0 0 0/.85)}
+dialog img{width:100%;height:auto;max-height:86vh;object-fit:contain;display:block;border-radius:14px}
+dialog button{margin:12px auto 0;display:block}
+</style>
+<section id="history">
+<div class="wrap">
+<div class="tag">Medical history · Where the condition started</div>
+<h2>The day the treatment began</h2>
+<p>Old records from an account that doesn't exist anymore. The promises inside still do. Swipe through, tap to enlarge.</p>
+<div class="reel" id="reel"></div>
+<div class="nav"><button id="prev">Previous</button><button id="next">Next</button></div>
+</div>
+<dialog id="zoom"><img id="zoomImg" alt=""><button id="zoomClose">Close</button></dialog>
+</section>
+
+<style>
+#lab{background:var(--paper)}
+table{width:100%;border-collapse:collapse;background:var(--bg);border-radius:18px;overflow:hidden;font-size:16px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft);font-weight:800}
+.flag{font-weight:800;white-space:nowrap}.hi{color:var(--red)}.ok{color:var(--green)}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(14px + 7.5em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft);font-size:14px}.stack td:empty{display:none}}
+</style>
+<section id="lab">
+<div class="wrap">
+<div class="tag">Step 4 · Lab results</div>
+<h2>Some values are very high</h2>
+<table class="stack"><thead><tr><th>Test</th><th>Result</th><th>Normal</th><th>Flag</th></tr></thead><tbody id="labBody"></tbody></table>
+</div>
+</section>
+
+<style>
+#gifts{background:#0b1a10;color:#e6f2e4}
+#gifts .tag{color:var(--haldi)}
+.box{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:8px}
+.film{margin:0;background:#06100a;border:2px solid #2e4a35;border-radius:14px;padding:10px;box-shadow:0 0 30px rgb(159 240 168/.15)}
+.film button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden}
+.film button:focus-visible{outline:3px solid var(--haldi)}
+.film img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block;filter:invert(1) grayscale(1) contrast(1.25);transition:filter .8s}
+.film.dev img{filter:none}
+.film figcaption{font-size:14px;margin-top:10px;color:#b9d6bd}
+.film figcaption b{display:block;color:#fff;font-size:15px}
+</style>
+<section id="gifts">
+<div class="wrap">
+<div class="tag">Scan reports · Exhibits on file</div>
+<h2 style="color:#fff">X-rays of evidence</h2>
+<p>Tap a scan to develop it.</p>
+<div class="box">
+<figure class="film"><button aria-label="Develop scan of Thor's hammer"><img src="img/hammer.jpg" alt="A small metal Thor's hammer keychain on a desk" width="720" height="1280" loading="lazy"></button><figcaption><b>Exhibit A · Thor's hammer</b>Gifted by the patient. Only the worthy can lift it. The engineer lifts it daily.</figcaption></figure>
+<figure class="film"><button aria-label="Develop scan of the keychain"><img src="img/keychain.jpg" alt="A cartoon keychain with a strap that reads BEAUTIFUL" width="720" height="1280" loading="lazy"></button><figcaption><b>Exhibit B · the keychain</b>The strap says BEAUTIFUL. The radiologist agrees with the label.</figcaption></figure>
+</div>
+</div>
+</section>
+
+<style>
+#dx .wrap{text-align:center}
+.stamp{display:inline-block;max-width:calc(100% - 24px);border:5px solid var(--red);color:var(--red);border-radius:14px;padding:12px 18px;transform:rotate(-3deg);margin:14px 0 18px}
+.stamp h3{font-size:clamp(26px,7vw,40px)}
+.stamp div{font-size:15px}
+.stamp div{font-weight:800}
+</style>
+<section id="dx">
+<div class="wrap">
+<div class="tag">Step 5 · Diagnosis</div>
+<div><div class="stamp"><h3>Chronic best friendship</h3><div>Code BFF-8 · Prognosis: incurable</div></div></div>
+<p>No treatment needed. Both patients refuse to be cured.</p>
+</div>
+</section>
+
+<style>
+#rx{background:var(--green);color:#fff}
+#rx .tag{color:var(--haldi)}
+.rxpad{background:#fff;color:#14170f;border-radius:18px;padding:22px 20px;position:relative}
+.rxpad .big{font:800 52px/1 "Baloo 2",serif;color:var(--haldi);float:left;margin:-4px 14px 0 0}
+.rxpad ol{margin:0;padding:0;list-style:none;display:grid;gap:14px;clear:both;padding-top:8px}
+.rxpad li{border-bottom:1px dashed #cfd8c9;padding-bottom:12px}
+.rxpad li b{display:block;font-size:18px}
+.rxpad li span{color:#4b5546;font-size:15px}
+.rxpad .note{margin-top:14px;font-weight:800;color:#2f6b3a}
+</style>
+<section id="rx">
+<div class="wrap">
+<div class="tag">Step 6 · Prescription for 2027</div>
+<h2>Take as directed</h2>
+<div class="rxpad">
+<div class="big">℞</div><div style="font-weight:800">For: Madhu · Valid: all of 2027 · Refills: unlimited<br><span style="font-weight:600;color:#4b5546;font-size:15px">Prescribed by an engineer. Not valid at any pharmacy, Dr. Madhu may correct it.</span></div>
+<ol id="rxList"></ol>
+<div class="note">Pathya: talking less is allowed. Forgetting each other is not.</div>
+</div>
+</div>
+</section>
+
+<style>
+#letter{background:var(--bg)}
+.letter{background:var(--paper);border-radius:18px;padding:26px 22px;border-left:0;font-size:18px}
+.letter p{margin:0 0 14px}
+.sign{font-family:"Baloo 2",sans-serif;font-size:24px;color:var(--green)}
+</style>
+<section id="letter">
+<div class="wrap">
+<div class="tag">Engineer's note</div>
+<h2>Before you go study</h2>
+<div class="letter">
+<p>Madhu,</p>
+<p>Eight years. One meeting. Thousands of memes, endless reels, a lot of chai about other people, a daily fight over who texts first, and all the trauma we trusted each other with.</p>
+<p>2027 is your NEET PG year. You'll be buried in books, and we'll talk less, maybe a lot less. That's okay. Go chase it with everything you've got.</p>
+<p>Just remember this: whether I'm in your days or not, all I want is for you to be happy. Truly happy. With me or without me.</p>
+<p>And if you ever need a laugh, a rant, or someone to blame for not texting first, I'm one message away.</p>
+<p>Anam cara means soul friend, and that's what you'll always be to me too, however busy this year gets.</p>
+<p>Happy New Year. Go become the best Vaidya ever.</p>
+<p class="sign">Your anam cara</p>
+</div>
+</div>
+</section>
+
+<style>
+#end{background:#14170f;color:#fff;text-align:center;padding-block:70px;position:relative;overflow:hidden}
+#end h2{font-size:clamp(40px,10vw,60px);color:var(--haldi)}
+#end p{color:#d8dfd3;margin:0 0 22px}
+#reply{min-height:28px;font-weight:800;margin-top:18px;color:#9ff0a8}
+#fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+</style>
+<section id="end">
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="wrap">
+<h2>Happy New Year 2027</h2>
+<p>Checkup complete. Patient may now be discharged.</p>
+<button id="discharge">Discharge patient</button>
+<div id="reply" aria-live="polite"></div>
+</div>
+</section>
+
+<script>
+{
+const prak=[["Pitta (fire)",45,"#e8590c","Fights over who texts first, and wins every time"],["Vata (air)",35,"#f2a900","Overthinks at 2 AM, then sends fourteen reels"],["Kapha (earth)",20,"#2f6b3a","Loyal. Stays, no matter what"]];
+document.getElementById('bars').innerHTML=prak.map(([n,v,c,t])=>`<div class="bar"><div class="top"><span>${n}</span><span>${v}%</span></div><div class="track"><div class="fill" data-w="${v}" style="background:${c}"></div></div><small>${t}</small></div>`).join('');
+const lab=[["Memes exchanged per day","20+","2 to 3","High","hi"],["Reels forwarded","Lost count","Some","Overdose","hi"],["Chai spilled about other people","Daily","Rarely","High","hi"],["\u201cWho texts first\u201d fights","Daily","Zero","Chronic","hi"],["Narcissism","Off the chart","Normal","Patient proud of it","hi"],["Trauma shared","Everything","Some","Safe space","ok"],["Distance","~145 km","Any","No effect","ok"],["In-person meetings","1","Any","Rare, precious","ok"],["Loyalty","100%","100%","Normal","ok"]];
+document.getElementById('labBody').innerHTML=lab.map(([a,b,c,d,k])=>`<tr><td><b>${a}</b></td><td>${b}</td><td>${c}</td><td class="flag ${k}">${d}</td></tr>`).join('');
+const rx=[["Tab. NEET PG Focus","Morning and night, until result day"],["Chai","2 cups a day. Anupana: one meme"],["Sleep","At least 6 hours, yes, even during prep"],["Reels from your anam cara","SOS only, when you need a laugh"],["Self-love","Continue the narcissism. It suits you"],["Text first","Either of us. Nobody is keeping count (we are)"]];
+document.getElementById('rxList').innerHTML=rx.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
+for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
+
+const chats=[["request","Onset","Patient begs for a best friend, with three crying emojis."],["vachan","Vows taken","“Mar jayenge but vachan nahi todenge.” Patient demands a yes or no."],["threat","Complication","Threat level high: say yes, or she finds a boyfriend instead."],["jan26","26 Jan 2024","Negotiations from the hostel. The BFF deal gets sealed."],["forever","Long-term prescription","“I will be ur forever.” Signed, stamped, still valid."],["naming","Naming trial","“Mathura” rejected. Final ruling: baby se janu tak, anything goes."]];
+document.getElementById('reel').innerHTML=chats.map(([f,t,c])=>`<figure class="chat"><button data-src="img/${f}.jpg" aria-label="Enlarge: ${t}"><img src="img/${f}.jpg" alt="Chat screenshot: ${t}" width="540" height="1200" loading="lazy"></button><figcaption><b>${t}</b>${c}</figcaption></figure>`).join('');
+const reel=document.getElementById('reel');
+const step=d=>{const w=reel.querySelector('.chat').getBoundingClientRect().width+14;reel.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));document.getElementById('next').addEventListener('click',()=>step(1));
+reel.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+const dlg=document.getElementById('zoom'),zi=document.getElementById('zoomImg');
+reel.addEventListener('click',e=>{const b=e.target.closest('button[data-src]');if(!b)return;zi.src=b.dataset.src;zi.alt=b.getAttribute('aria-label');try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}});
+document.getElementById('zoomClose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+document.querySelectorAll('.film button').forEach(b=>b.addEventListener('click',()=>b.closest('.film').classList.toggle('dev')));
+const nadi=document.getElementById('nadi');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;if(e.target.id==='nadi')nadi.classList.add('on');if(e.target.id==='prakriti')document.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');}),{threshold:.35});
+io.observe(nadi);io.observe(document.getElementById('prakriti'));
+document.getElementById('start').addEventListener('click',()=>{nadi.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});nadi.classList.add('on')});
+const cv=document.getElementById('fx'),ctx=cv.getContext('2d');let parts=[],raf=0;
+const cols=['#f2a900','#7fc28a','#ffffff','#e8590c','#ffd6e0'];
+function burst(){const r=cv.getBoundingClientRect();cv.width=r.width;cv.height=r.height;for(let i=0;i<160;i++)parts.push({x:r.width/2,y:r.height*0.55,vx:(Math.random()-.5)*12,vy:-Math.random()*13-4,s:Math.random()*6+4,c:cols[i%cols.length],a:1});if(!raf)loop()}
+function loop(){ctx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.a-=.008;ctx.globalAlpha=Math.max(p.a,0);ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,p.s,p.s*.6)});parts=parts.filter(p=>p.a>0&&p.y<cv.height+20);raf=parts.length?requestAnimationFrame(loop):0}
+const replies=["Request denied. Lifetime admission.","Still denied. This friendship has no discharge date.","Okay fine, discharged. Now go study, future Vaidya. Happy New Year!"];let n=0;
+document.getElementById('discharge').addEventListener('click',()=>{document.getElementById('reply').textContent=replies[Math.min(n,2)];n++;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)burst()});
+}
+</script>
+</body>
+</html>
